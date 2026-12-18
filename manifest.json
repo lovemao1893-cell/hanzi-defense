@@ -1,0 +1,9 @@
+{
+ "name":"汉字御阵 · 三国智谋录","short_name":"汉字御阵","lang":"zh-CN",
+ "id":"./","start_url":"./","scope":"./","display":"standalone","orientation":"portrait-primary",
+ "theme_color":"#f4e8d9","background_color":"#f4e8d9",
+ "icons":[
+ {"src":"icons/192.png","sizes":"192x192","type":"image/png"},
+ {"src":"icons/512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+ ]
+}
